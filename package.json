@@ -3,15 +3,16 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --watch src/index.js"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
+  "author": "Paul Collado",
+  "license": "MIT",
+  "description": "A Task Management API built with Node.js and Express",
   "dependencies": {
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
-    "uuid": "^14.0.0"
+    "uuid": "^8.3.2"
   }
 }
